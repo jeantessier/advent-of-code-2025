@@ -72,6 +72,7 @@ Or see the full list of tests with:
 
 ```bash
 ./bin/rspec --format documentation specs
+```
 
 > You may need to install RSpec with:
 >
